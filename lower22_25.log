@@ -1,0 +1,16 @@
+== n=22
+n=22 no witness k<=300000000
+cert OK: 300000000 failure witnesses valid (n=22)
+cae049a0a55f931dddd6b3d91d4ec80d9e06c4864246cc805597cbab9547c93d  cert_lower_22.bin
+== n=23
+n=23 no witness k<=300000000
+cert OK: 300000000 failure witnesses valid (n=23)
+a3ca77f86f8a0957b3afdd95169e5991fa1c6ab03e72643cb6ae4b5d865aceb3  cert_lower_23.bin
+== n=24
+n=24 no witness k<=300000000
+cert OK: 300000000 failure witnesses valid (n=24)
+1265952ca62c7c4d76814864596301aa906526299cf05b2d4e4431bc62e76183  cert_lower_24.bin
+== n=25
+n=25 no witness k<=300000000
+cert OK: 300000000 failure witnesses valid (n=25)
+9bb4c7708c7245e76914f647b6f458c690a7e601b41947ff388903755d7ed230  cert_lower_25.bin

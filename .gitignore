@@ -1,0 +1,4 @@
+*.bin
+search
+verify
+__pycache__/
